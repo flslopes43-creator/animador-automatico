@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261209175504",
+  "titulo": "O Mistério da Caixa",
+  "estilo": "curio",
+  "criado": "2026-12-09T18:02:58",
+  "status": "previa"
+ },
+ {
   "id": "v20261209172047",
   "titulo": "A Campainha Misteriosa",
   "estilo": "decide",
